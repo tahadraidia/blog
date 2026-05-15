@@ -190,3 +190,25 @@ footer {
 .copyright {
   float: right;
 }
+
+/* Table stuff */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  border-bottom: 2px solid #ccc;
+}
+
+tbody tr + tr td {
+  border-top: 1px solid #eee;
+}
