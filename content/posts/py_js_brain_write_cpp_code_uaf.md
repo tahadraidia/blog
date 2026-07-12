@@ -1,9 +1,11 @@
 ---
-title: "When a Py/JS Brain Writes C++: A Bug Story"
+title: "When a Py/JS Brain Writes C++: A UAF Bug Story"
 date: 2025-06-17T19:59:37+01:00
+type: "vr"
+favorite: true
 ---
 
-### TL&DR
+### TL;DR
 
 After two weeks or so of writing in high-level programming langauges such as JS and Python, my brain adapated to a similar coding style when switching back to C++, which eventually led me to write buggy (UAF-prone) code due to the nature of language. If you're interested into the technical details, stick around!
 

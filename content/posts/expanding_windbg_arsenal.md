@@ -1,10 +1,9 @@
 ---
 title: "Expanding Our WinDBG Arsenal - Handleex Extension"
 date: 2023-07-14
-slug: expanding-our-windbg-arsenal-handleex-extension
-cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1689332063820/f169c4a5-6664-4b9f-b724-bd01923a9171.png
 tags: [cpp, c, reverse-engineering, windbg, ntdll]
-
+type: "vr"
+favorite: true
 ---
 
 > This post has been ported from Darkwaves InfoSec blog.

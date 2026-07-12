@@ -1,0 +1,22 @@
+{{ define "title" }}
+  All Posts &ndash; {{ .Site.Title }}
+{{ end }} 
+
+{{ define "main" }}
+  <section>
+    <h1>All Posts</h1>
+    <table>
+    <tbody>
+      {{ range .Pages }}
+      <tr>
+        <td>{{ .Date.Format "2006" }}</td>
+        <td>
+              <span class="fi fi-{{ lower .Params.country_flag }}"></span>
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </td>
+      </tr>
+      {{ end }}
+    </tbody>
+    </table>
+  </section>
+{{ end }}

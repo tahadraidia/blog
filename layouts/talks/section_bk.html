@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<body>
+  <h1>ROOT TALKS SECTION TEMPLATE IS BEING USED</h1>
+
+  <p>Title: {{ .Title }}</p>
+
+  <ul>
+    {{ range .Pages }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ul>
+</body>
+</html>

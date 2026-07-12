@@ -1,0 +1,30 @@
+[
+{
+"title": "dabu",
+"date": "11-05-2025",
+"description": ".NET Assembly Blob Unpacker Library",
+"source": "https://github.com/tahadraidia/dabu",
+"github":"https://github.com/tahadraidia/dabu"
+},
+{
+"title": "windbgext",
+"date": "02-08-2023",
+"description": "WinDBG Extension Library Wrapper C++ Header Only",
+"source": "https://github.com/tahadraidia/windbgext",
+"github":"https://github.com/tahadraidia/windbgext"
+},
+{
+"title": "rp4windbg",
+"date": "08-08-2023",
+"description": "RP++ Port to Windbg Extension",
+"source": "https://github.com/tahadraidia/rp4windbg",
+"github":"https://github.com/tahadraidia/rp4windbg"
+},
+{
+"title": "handleex",
+"date": "02-05-2023",
+"description": "Improved Native Handle Windbg Extension",
+"source": "https://github.com/tahadraidia/windbg-arsenal/tree/main/handleex",
+"github":"https://github.com/tahadraidia/windbg-arsenal/tree/main/handleex"
+}
+]

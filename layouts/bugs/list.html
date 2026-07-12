@@ -1,0 +1,28 @@
+{{ define "title" }}
+  Conference Talks &ndash; {{ .Site.Title }}
+{{ end }} 
+
+{{ define "main" }}
+  <section>
+    <h1>Bugs & Advisories</h1>
+    <table>
+    <thead>
+      <tr>
+        <th>CVE</th>
+        <th>Title</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {{ range sort site.Data.advisories "date" "desc" }}
+      <tr>
+        <td>{{ .cve }}</td>
+        <td>{{ .title }}</td>
+        <td>{{ dateFormat "2006" .date }}</td>
+      </tr>
+      {{ end }}
+    </tbody>
+    </table>
+  </section>
+{{ end }}

@@ -1,0 +1,31 @@
+{{ define "title" }}
+  Conference Talks &ndash; {{ .Site.Title }}
+{{ end }} 
+
+{{ define "main" }}
+  <section>
+    <h1>Conference talks</h1>
+    <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Event</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {{ range .Pages }}
+      <tr>
+        <td>{{ .Date.Format "2006" }}</td>
+        <td>{{ .Params.conference }}</td>
+        <td>
+              <span class="fi fi-{{ lower .Params.country_flag }}"></span>
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </td>
+      </tr>
+      {{ end }}
+    </tbody>
+    </table>
+  </section>
+{{ end }}

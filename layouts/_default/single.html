@@ -1,0 +1,30 @@
+{{ define "title" }}
+  {{ .Title }} &ndash; {{ .Site.Title }}
+{{ end }} 
+
+{{ define "main" }}
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "TechArticle",
+"headline": "{{ .Title }}",
+"description": "{{ .Description | default .Summary }}",
+"datePublished": "{{ .Date.Format "2006-01-02" }}",
+"dateModified": "{{ .Lastmod.Format "2006-01-02" }}",
+"author": {
+"@type": "Person",
+"name": "Taha Draidia",
+"url": "https://tahadraidia.com/about.html"
+},
+"url": "{{ .Permalink }}"
+}
+</script>
+
+<section>
+  <article class="page-content">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </article>
+</section>
+{{ end }}

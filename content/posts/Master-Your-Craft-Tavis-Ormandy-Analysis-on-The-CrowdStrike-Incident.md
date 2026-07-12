@@ -3,6 +3,9 @@ title: "Master Your Craft - Tavis Ormandy Analysis on The CrowdStrike Incident"
 categories: Security
 tags: ["CrowdStrike", "Assembly", "Low Level", "Reverse Engineer", "Debugger", "Vulnerability", "Exploit", "C", "C++", "CPP"]
 date: 2024-07-28
+type: "vr"
+favorite: true
+yt_link: j0Cl0KqTeyk
 ---
 
 #### Updated 08/07/2024

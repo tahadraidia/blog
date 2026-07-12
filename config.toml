@@ -2,12 +2,14 @@ baseURL = "https://tahadraidia.com/"
 languageCode = "en-us"
 title = "Taha Draidia"
 theme = "tahadraidia_theme_v2"
+enableEmoji = true
+summaryLength = 25
 
 [params]
   authorName = "Taha Draidia"
-  websiteDescription = "Security Research and Software Engineering"
+  websiteDescription = "Vulnerability Research · Binary Exploitation · System Internals"
   titleHeader1 = "Taha Draidia's Website"
-  titleHeader2 = "Security Research and Software Engineering"
+  titleHeader2 = "Vulnerability Research · Binary Exploitation · System Internals"
   [params.socials]
     github = "tahadraidia"
     linkedin = "tahadraidia"
@@ -18,6 +20,10 @@ theme = "tahadraidia_theme_v2"
   [markup.highlight]
     noClasses = false
     lineNos = false
-
   [markup.goldmark.renderer]
     unsafe= true
+  [markup.goldmark.parser.attribute]
+    block = true
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+        table = true

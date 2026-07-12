@@ -1,0 +1,42 @@
+{{ define "title" }}
+  {{ .Title }} &ndash; {{ .Site.Title }}
+{{ end }} 
+
+{{ define "main" }}
+
+<section>
+  <article class="page-content">
+    <h1>{{ .Title }} ({{ .Params.conference }} {{ dateFormat "2006" .Params.conference_date }})</h1>
+    <h4>Information</h4>
+    <ul>
+      <li><b>Conference:</b> {{ .Params.conference }} </li>
+      <li><b>Language:</b> {{ .Params.language }} </li>
+      <li><b>location:</b> {{ .Params.conference_location }} </li>
+      <li><b>Date:</b> {{ .Params.conference_date }} </li>
+      <li><b>Speaker:</b> {{ site.Params.authorName }} </li>
+    </ul>
+    <h4>Slides</h4>
+      <ul>
+        <li><b>Download:</b> <a href="{{ .Params.slides }}">{{ .Params.slides }}</a></li>
+      </ul>
+    <h4>Abstract</h4>
+    <p>{{ .Params.abstract }}</p>
+    {{ with .Params.video_id }}
+    <h4>Video</h4>
+    <div class="video-container">
+      <iframe
+        src="https://www.youtube.com/embed/{{ . }}"
+        title="YouTube video player"
+        allowfullscreen>
+      </iframe>
+    </div>
+    {{ end }}
+    {{ with .Params.resources }}
+    <h4>Resources</h4>
+    <ul>
+      <li><a href="{{ . }}">{{ . }}</a></li>
+    </ul>
+    {{ end }}
+  </article>
+</section>
+{{ end }}

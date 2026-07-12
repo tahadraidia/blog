@@ -1,9 +1,41 @@
 
 {{ define "main" }}
 <section>
+
+<div id="short-intro">
+  <img
+    src="https://avatars.githubusercontent.com/u/3128363?v=4"
+    alt="Taha Draidia"
+  />
+
+  <div id="short-intro-parag">
+    <h2>Vulnerability Research and Binary Exploitation</h2>
+    
+    <p>
+      I specialize in memory corruption, system internals and low-level software security.
+    </p>
+
+    <p>
+      This site contains vulnerability research, exploit-development notes,
+      debugging tools, and open-source security projects.
+    </p>
+
+    <div id="short-intro-links">
+      <a href="/posts/">Read the research</a>
+      <a href="/bugs/">View vulnerabilities</a>
+    </div>
+
+  </div>
+</div>
+
 <div class="entries-list">
 
-{{ range where .Site.RegularPages "Section" "posts" }}
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ $posts = where $posts "Params.type" "eq" "vr" }}
+{{ $posts = where $posts "Params.favorite" "eq" true }}
+
+{{ range $posts }}
+
 <article class="entry">
   <header class="entry-header">
     <h3 class="entry-title">
@@ -11,9 +43,8 @@
     </h3>
     <p class="entry-date">{{ .Date.Format "January 2, 2006" }}</p>
   </header>
-
   <div class="entry-excerpt p-summary">
-    <p>{{ .Summary }}</p>
+    <p>  {{ .Summary | plainify | htmlUnescape  | truncate 180 }}</p>
   </div>
 </article>
 {{ end }}
