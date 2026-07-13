@@ -1,5 +1,39 @@
 <footer id="footer" class="site-footer">
+  <nav id="socials" aria-label="Social links">
+    <a
+      href="https://github.com/{{ .Site.Params.socials.github }}"
+      aria-label="GitHub"
+      target="_blank"
+      rel="noopener noreferrer">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+    </a>
+
+    <a
+      href="https://www.linkedin.com/in/{{ .Site.Params.socials.linkedin }}/"
+      aria-label="LinkedIn"
+      target="_blank"
+      rel="noopener noreferrer">
+      <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+    </a>
+
+    <a
+      href="https://twitter.com/{{ .Site.Params.socials.twitter }}"
+      aria-label="Twitter"
+      target="_blank"
+      rel="noopener noreferrer">
+      <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+    </a>
+
+    <a
+      href="https://www.youtube.com/@{{ .Site.Params.socials.youtube }}"
+      aria-label="YouTube"
+      target="_blank"
+      rel="noopener noreferrer">
+      <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+  </nav>
+
   <div class="copyright">
-      <p>&copy; 2017-{{ time.Now.Year }} Taha Draidia</p>
+    <p>&copy; 2017–{{ time.Now.Year }} Taha Draidia</p>
   </div>
 </footer>

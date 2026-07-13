@@ -278,3 +278,36 @@ tbody tr + tr td {
   height: 100%;
   border: 0;
 }
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+#socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+#socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+#socials a:hover {
+  opacity: 0.7;
+}
+
+.copyright p {
+  margin: 0;
+}
