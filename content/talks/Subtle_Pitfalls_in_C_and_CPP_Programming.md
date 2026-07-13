@@ -6,7 +6,7 @@ language: "English"
 conference_location: "London"
 video: ""
 video_id: "4ElScnlCPc8"
-slides: "https://github.com/tahadraidia/talks/blob/main/2026/subtle_pitfalls_in_c_and_cpp_programming/Subtle%20Pitfalls%20in%20C%20and%20C%2B%2B%20Programming.pdf"
+slides: "https://github.com/tahadraidia/talks/blob/main/2026/subtle_pitfalls_in_c_and_cpp_programming/Subtle%20Pitfalls%20in%20C%20and%20C%2B%2B%20Programming.pdf?raw=1"
 country_flag: gb
 conference: "Hack::Soho"
 abstract: |
