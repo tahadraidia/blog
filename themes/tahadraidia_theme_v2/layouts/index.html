@@ -36,6 +36,23 @@
 
 {{ range $posts }}
 
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "TechArticle",
+"headline": "{{ .Title }}",
+"description": "{{ .Description | default .Summary }}",
+"datePublished": "{{ .Date.Format "2006-01-02" }}",
+"dateModified": "{{ .Lastmod.Format "2006-01-02" }}",
+"author": {
+"@type": "Person",
+"name": "Taha Draidia",
+"url": "https://tahadraidia.com/about.html"
+},
+"url": "{{ .Permalink }}"
+}
+</script>
+
 <article class="entry">
   <header class="entry-header">
     <h3 class="entry-title">
@@ -47,6 +64,7 @@
     <p>  {{ .Summary | plainify | htmlUnescape  | truncate 180 }}</p>
   </div>
 </article>
+
 {{ end }}
 
 </div>
