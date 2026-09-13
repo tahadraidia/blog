@@ -22,13 +22,6 @@
 },
 {
 "cve": "N/A",
-"title": "Stored XSS in Endpoint Security Desktop Client",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
 "title": "Weak SQLite Database ACLs Allow Unprivileged Modification",
 "date": "2023-12-21",
 "has_writeup": false,
@@ -124,12 +117,5 @@
 "date": "2022-12-21",
 "has_writeup": false,
 "writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Self-XSS in Amazon Web Interface",
-"date": "2019-12-21",
-"has_writeup": true,
-"writeup": "https://www.youtube.com/watch?v=kAn4-8Ompro"
 }
 ]
