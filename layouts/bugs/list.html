@@ -5,11 +5,13 @@
 {{ define "main" }}
   <section>
     <h1>Bugs & Advisories</h1>
+    Bugs found during client work. The affected companies can't be named, I can discuss technical details where permitted.
     <table>
     <thead>
       <tr>
-        <th>CVE</th>
         <th>Title</th>
+        <th>Target</th>
+        <th>Impact</th>
         <th>Date</th>
       </tr>
     </thead>
@@ -17,9 +19,10 @@
     <tbody>
       {{ range sort site.Data.advisories "date" "desc" }}
       <tr>
-        <td>{{ .cve }}</td>
         <td>{{ .title }}</td>
-        <td>{{ dateFormat "2006" .date }}</td>
+        <td>{{ .target }}</td>
+        <td>{{ .impact }}</td>
+        <td>{{ .date }}</td>
       </tr>
       {{ end }}
     </tbody>

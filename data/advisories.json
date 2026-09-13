@@ -1,121 +1,138 @@
 [
-{
-"cve": "N/A",
-"title": "Windows LPE via Insecure File Permissions (Service DLL Replacement as SYSTEM)",
-"date": "2026-12-01",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Driver Denial of Service via Integer Overflow in Entropy Routine",
-"date": "2024-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "LPE via Weak SQLite ACLs and Stored XSS in Endpoint Security Client",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Weak SQLite Database ACLs Allow Unprivileged Modification",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "LPE via Arbitrary Write and Self-Protection Bypass",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Arbitrary Write Primitive via Insecure Mount-Point Operation",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Self-Protection Bypass via Minifilter Logic Flaw",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Heap Buffer Overflow in Privileged Local RPC Service",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "RPC Authorization Bypass Enables Unprivileged System-Service Access",
-"date": "2023-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Out-of-Bounds Write via Insufficient IOCTL Validation in OEM Driver",
-"date": "2022-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Out-of-Bounds Read/Write via Insufficient IOCTL Validation in OEM Driver",
-"date": "2022-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Unprotected Named Pipe Enables Unauthorized Premium Feature Access",
-"date": "2021-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Format String Vulnerability in Security Product Logging Component",
-"date": "2024-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Arbitrary Delete Primitive via Insecure Mount-Point Operation",
-"date": "2022-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Stack-Based Buffer Overflow in Privileged Service Logging Handler",
-"date": "2024-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "LPE via TOCTOU in Laptop Vendor Update Service",
-"date": "2022-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-},
-{
-"cve": "N/A",
-"title": "Integer Overflow in Privileged Optimization Service",
-"date": "2022-12-21",
-"has_writeup": false,
-"writeup": "N/A"
-}
+ {
+      "title": "LPE via Insecure File Permissions (Service DLL Replacement)",
+      "target": "Privileged Windows service",
+      "impact": "Code execution as SYSTEM",
+      "date": 2026,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Stack-Based Buffer Overflow in Privileged Logging Handler",
+      "target": "Privileged Windows service",
+      "impact": "Code execution as SYSTEM",
+      "date": 2024,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Format String Vulnerability in Logging Component",
+      "target": "Endpoint security product",
+      "impact": "Memory disclosure / corruption",
+      "date": 2024,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Integer Overflow in Kernel Entropy Routine",
+      "target": "Windows kernel driver",
+      "impact": "Kernel denial of service",
+      "date": 2024,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Heap Buffer Overflow in Privileged Local RPC Service",
+      "target": "Privileged RPC service",
+      "impact": "Code execution as SYSTEM",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "LPE via Arbitrary Write and Self-Protection Bypass",
+      "target": "Endpoint security product",
+      "impact": "Code execution as SYSTEM",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Arbitrary Write Primitive via Insecure Mount-Point Handling",
+      "target": "Privileged Windows service",
+      "impact": "Arbitrary file write -> SYSTEM",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "RPC Authorization Bypass Enables Unprivileged Service Access",
+      "target": "Privileged RPC service",
+      "impact": "Privilege boundary bypass",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Self-Protection Bypass via Minifilter Logic Flaw",
+      "target": "Windows minifilter driver",
+      "impact": "Security control bypass",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "LPE via Unprivileged Database Modification",
+      "target": "Endpoint security client",
+      "impact": "Code execution as SYSTEM",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Weak Database ACLs Allow Unprivileged Modification",
+      "target": "Endpoint security client",
+      "impact": "Integrity / configuration bypass",
+      "date": 2023,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Out-of-Bounds Write via Insufficient IOCTL Validation",
+      "target": "OEM kernel driver",
+      "impact": "Kernel memory corruption",
+      "date": 2022,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Out-of-Bounds Read/Write via Insufficient IOCTL Validation",
+      "target": "OEM kernel driver",
+      "impact": "Kernel memory disclosure / corruption",
+      "date": 2022,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "LPE via TOCTOU in Vendor Update Service",
+      "target": "Privileged Windows service",
+      "impact": "Code execution as SYSTEM",
+      "date": 2022,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Integer Overflow in Privileged Optimization Service",
+      "target": "Privileged Windows service",
+      "impact": "Memory corruption",
+      "date": 2022,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Arbitrary Delete Primitive via Insecure Mount-Point Handling",
+      "target": "Privileged Windows service",
+      "impact": "Arbitrary file delete",
+      "date": 2022,
+      "has_writeup": false,
+      "writeup": "N/A"
+    },
+    {
+      "title": "Unprotected Named Pipe Exposes Privileged Interface",
+      "target": "Windows IPC / named pipe",
+      "impact": "Authorization bypass",
+      "date": 2021,
+      "has_writeup": false,
+      "writeup": "N/A"
+    }
 ]
