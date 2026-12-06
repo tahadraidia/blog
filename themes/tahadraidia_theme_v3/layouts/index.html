@@ -61,5 +61,15 @@
 </article>
 {{ end }}
 </div>
+
+<div class="entries-list talks-list">
+<h2>Recognition & References</h2>
+{{ range hugo.Data.short_recognition }}
+<article class="entry">
+  <h3 class="entry-title"><a href="{{ .url }}">{{ .title }}</a><span class="entry-detail"> — {{ .description }}.</span></h3>
+</article>
+{{ end }}
+</div>
+
 </section>
 {{ end }}

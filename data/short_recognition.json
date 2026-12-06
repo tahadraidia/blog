@@ -1,0 +1,26 @@
+[
+{
+"title": "Reverse",
+"description": "Acknowledged for technical guidance in reverse engineering research",
+"url":"https://github.com/zboralski/reverse",
+"rank":""
+},
+{
+"title": "tl;dr sec",
+"description": "Featured research on OSQuery for offensive security",
+"url":"https://tldrsec.com/p/tldr-sec-214",
+"rank":""
+},
+{
+"title": "Mozilla",
+"description": "Referenced tooling for Firefox build environment setup",
+"url":"https://bugzilla.mozilla.org/show_bug.cgi?id=1108771#c4",
+"rank":""
+},
+{
+"title": "IOActive ",
+"description": "Research featured in a Signal Messenger security case study",
+"url":"https://www.ioactive.com/signal-messenger-security-a-research-case-study/",
+"rank":""
+}
+]
