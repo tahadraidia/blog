@@ -1,7 +1,7 @@
 baseURL = "https://tahadraidia.com/"
 languageCode = "en-us"
 title = "Taha Draidia"
-theme = "tahadraidia_theme_v2"
+theme = "tahadraidia_theme_v3"
 enableEmoji = true
 summaryLength = 25
 
@@ -10,6 +10,7 @@ summaryLength = 25
   websiteDescription = "Vulnerability Research · Binary Exploitation · System Internals"
   titleHeader1 = "Taha Draidia's Website"
   titleHeader2 = "Vulnerability Research · Binary Exploitation · System Internals"
+  cvUrl = "https://www.linkedin.com/in/tahadraidia/"
   [params.socials]
     github = "tahadraidia"
     linkedin = "tahadraidia"

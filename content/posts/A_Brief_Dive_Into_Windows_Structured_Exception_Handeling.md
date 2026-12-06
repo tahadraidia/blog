@@ -3,7 +3,6 @@ title: "A Brief Dive Into Windows Structured Exception Handling"
 date: 2021-12-22T07:27:39Z
 categories: ["Exploit Development", "Low Level"]
 tags: ["OSED", "PEN301", "Windows", "Assembly x86", "System", "FASM", "Windbg"]
-type: "vr"
 favorite: true
 ---
 

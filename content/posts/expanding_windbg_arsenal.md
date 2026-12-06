@@ -1,5 +1,5 @@
 ---
-title: "Expanding Our WinDBG Arsenal - Handleex Extension"
+title: "Expanding Our WinDBG Arsenal: Handleex Extension"
 date: 2023-07-14
 tags: [cpp, c, reverse-engineering, windbg, ntdll]
 type: "vr"

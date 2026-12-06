@@ -1,9 +1,13 @@
 ---
-title: "When a Py/JS Brain Writes C++: A UAF Bug Story"
+title: "A C++ Use-After-Free Bug Story"
 date: 2025-06-17T19:59:37+01:00
 type: "vr"
 favorite: true
 ---
+
+### Update
+
+The title has been updated for clarity. The technical content remains unchanged.
 
 ### TL;DR
 

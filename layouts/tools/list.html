@@ -15,7 +15,7 @@
     </thead>
 
     <tbody>
-      {{ range sort site.Data.tools "date" "desc" }}
+      {{ range sort hugo.Data.tools "date" "desc" }}
       <tr>
         <td>
               <a href="{{ .github }}">{{ .title }}</a>

@@ -1,5 +1,5 @@
 ---
-title: "Master Your Craft - Tavis Ormandy Analysis on The CrowdStrike Incident"
+title: "A Low-Level Analysis of the CrowdStrike Incident"
 categories: Security
 tags: ["CrowdStrike", "Assembly", "Low Level", "Reverse Engineer", "Debugger", "Vulnerability", "Exploit", "C", "C++", "CPP"]
 date: 2024-07-28
@@ -8,11 +8,15 @@ favorite: true
 yt_link: j0Cl0KqTeyk
 ---
 
+### Update
+
+The title has been updated for clarity. The technical content remains unchanged.
+
 #### Updated 08/07/2024
 I received a lot of criticism suggesting I was trying to prove Tavis Ormandy wrong, which is not true. In fact, my entire video and post aim to delve into and support what Tavis explained.
 
 - This post discusses how Tavis Ormandy called out misinformation spreading on Twitter.
-- When I referred to "the author of the tweet," I meant the person whose tweet Tavis was highlighting.
+- When I referred to "the author of the x," I meant the person whose x Tavis was highlighting.
 - Tavis is well respected in the industry, and I have always expressed my respect and admiration for his work.
 
 {{< youtube Yd5rh1eu__0 >}}
@@ -23,11 +27,11 @@ This post isn't about accusing anyone or causing drama. It’s meant to show how
 
 With that in mind, this post will discuss Tavis Ormandy's thread on X about the CS incident, which you can find below.
 
-{{< tweet user=taviso id=1814762302337654829 >}}
+{{< x user=taviso id=1814762302337654829 >}}
 
 
-#### Origin - The tweet
-In my humble opinion, I found this tweet somewhat off-putting. It seemed to imply that the author had a comprehensive understanding of every aspect of the C++ language. Let's be honest, even Bjarne Stroustrup himself has admitted that it's impossible to keep up with all the details of the language. C++ is vast and complex, and no one can master it entirely.
+#### Origin - The x
+In my humble opinion, I found this x somewhat off-putting. It seemed to imply that the author had a comprehensive understanding of every aspect of the C++ language. Let's be honest, even Bjarne Stroustrup himself has admitted that it's impossible to keep up with all the details of the language. C++ is vast and complex, and no one can master it entirely.
 
 Another point worth noting is the apparent confusion between technical jargon and tool terminology. For instance, `analyze` is a built-in extension or command in WinDBG that helps in debugging when an exception occurs. The use of the `!` symbol indicates that it is an extension.
 
@@ -40,7 +44,7 @@ The second evidence used but the author, was a pseudo C code showcasing how memo
 
 The second piece of evidence presented by the author was a pseudo C code example illustrating memory alignment, intended to support the theory of a NULL pointer dereference. However, someone not familiar with low-level aspects might mistakenly accept the illustration as accurate, when in fact, it is not.
 
-{{< tweet user=taviso id=1814762306041225589 >}}
+{{< x user=taviso id=1814762306041225589 >}}
 
 The error lies in the representation of memory alignment and offset of different types, for the sake of simplicity I made this c++ program that illustrates the idea of memory alignments of an object, this example uses `__breakpoint()` macro to fire up your debugger, you might need to set your debugger to postmortum first. 
 
@@ -107,7 +111,7 @@ This demonstrates that the example provided by the author is inaccurate in a rea
 
 #### The devil is in The Details 
 
-{{< tweet user=taviso id=1814762308050301010 >}}
+{{< x user=taviso id=1814762308050301010 >}}
 
 This section is the crux of the matter, highlighting the importance of attention to detail, especially when performing lower-level analysis such as with assembly language.
 
@@ -121,7 +125,7 @@ This instruction copies the value stored at the address in r8 into r9d. If r8 co
 
 Now, let’s imagine r8 holds 0xdeadbeef, a valid memory address. The instruction would then grab a dword from the memory location pointed to by r8. If 0xdeadbeef contains the bytes 0x41 0x42 0x43 0x44 0x45 0x46 0x47 0x48 ..., only the first 4 bytes, 0x41 0x42 0x43 0x44, would be returned.
 
-With this understanding of dereferencing, Tavis's tweet suggests that if r0 holds NULL (0x0) and 0x9c is the offset of the field, we should expect an instruction like [r8+0x9c]. This makes sense, and Tavis demonstrates this with an example on Godbolt.
+With this understanding of dereferencing, Tavis's x suggests that if r0 holds NULL (0x0) and 0x9c is the offset of the field, we should expect an instruction like [r8+0x9c]. This makes sense, and Tavis demonstrates this with an example on Godbolt.
 
 [Example created by Tavis](https://godbolt.org/z/sdz4PGxxo)
 
@@ -151,7 +155,7 @@ int main() {
 #### Fatality
 It turns out that a NULL check was in place, so the theory about NULL pointer dereferencing is incorrect.
 
-{{< tweet user=taviso id=1814762312211046703 >}}
+{{< x user=taviso id=1814762312211046703 >}}
 
 #### Takeaways
 - Attention to detail is crucial. 

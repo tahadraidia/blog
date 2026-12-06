@@ -17,7 +17,7 @@
     </thead>
 
     <tbody>
-      {{ range sort site.Data.advisories "date" "desc" }}
+      {{ range sort hugo.Data.advisories "date" "desc" }}
       <tr>
         <td>{{ .title }}</td>
         <td>{{ .target }}</td>

@@ -1,0 +1,65 @@
+
+{{ define "main" }}
+<section>
+
+<div class="entries-list">
+<h2>Research</h2>
+
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ $posts = where $posts "Params.type" "eq" "vr" }}
+{{ $posts = where $posts "Params.favorite" "eq" true }}
+
+{{ range $posts }}
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "TechArticle",
+"headline": "{{ .Title }}",
+"description": "{{ .Description | default .Summary }}",
+"datePublished": "{{ .Date.Format "2006-01-02" }}",
+"dateModified": "{{ .Lastmod.Format "2006-01-02" }}",
+"author": {
+"@type": "Person",
+"name": "Taha Draidia",
+"url": "https://tahadraidia.com/about.html"
+},
+"url": "{{ .Permalink }}"
+}
+</script>
+
+<article class="entry">
+  <header class="entry-header">
+    <h3 class="entry-title">
+      <span class="entry-date">{{ .Date.Format "2006" }}</span><a href="{{ .RelPermalink }}" rel="bookmark">{{ .Title }}</a>
+    </h3>
+  </header>
+</article>
+
+{{ end }}
+</div>
+
+<div class="entries-list projects-list">
+<h2>Projects</h2>
+{{ range hugo.Data.tools }}
+<article class="entry">
+  <h3 class="entry-title"><a class="external-link" href="{{ .github | default .source }}">{{ .title }}</a><span class="entry-detail"> — {{ .description }}</span></h3>
+</article>
+{{ end }}
+</div>
+
+<div class="entries-list talks-list">
+<h2>Talks</h2>
+{{ range hugo.Data.talks }}
+{{ $talk := . }}
+{{ $url := .video | default .slide }}
+{{ range where site.RegularPages "Section" "talks" }}
+  {{ if eq .Title $talk.title }}{{ $url = .RelPermalink }}{{ end }}
+{{ end }}
+<article class="entry">
+  <h3 class="entry-title"><a href="{{ $url }}">{{ .title }}</a><span class="entry-detail"> — {{ .event }}{{ with .date }}, {{ substr . 6 4 }}{{ end }}.</span></h3>
+</article>
+{{ end }}
+</div>
+</section>
+{{ end }}
