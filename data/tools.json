@@ -9,14 +9,14 @@
 {
 "title": "windbgext",
 "date": "02-08-2023",
-"description": "Modern C++ debugger extension library.",
+"description": "C++23 debugger extension library.",
 "source": "https://github.com/tahadraidia/windbgext",
 "github":"https://github.com/tahadraidia/windbgext"
 },
 {
 "title": "rp4windbg",
 "date": "08-08-2023",
-"description": "WinDbg port of rp++",
+"description": "WinDbg port of rp++ by <a href=\"https://github.com/0vercl0k/rp\">Axel '0vercl0k' Souchet</a>",
 "source": "https://github.com/tahadraidia/rp4windbg",
 "github":"https://github.com/tahadraidia/rp4windbg"
 },
