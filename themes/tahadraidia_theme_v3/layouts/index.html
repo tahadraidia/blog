@@ -43,7 +43,7 @@
 <h2>Projects</h2>
 {{ range hugo.Data.tools }}
 <article class="entry">
-  <h3 class="entry-title"><a class="external-link" href="{{ .github | default .source }}">{{ .title }}</a><span class="entry-detail"> — {{ .description }}</span></h3>
+  <h3 class="entry-title"><a class="external-link" href="{{ .github | default .source }}">{{ .title }}</a><span class="entry-detail"> — {{ .description | safeHTML }}</span></h3>
 </article>
 {{ end }}
 </div>
